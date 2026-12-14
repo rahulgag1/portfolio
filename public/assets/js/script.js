@@ -231,8 +231,10 @@
             grabCursor: true,
             loop: true,
             speed: 1000,
-            autoplay: {
-                delay: 10000,
+           autoplay: {
+                delay: 4000,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true,
             },
             pagination: {
                 el: ".swiper-pagination",

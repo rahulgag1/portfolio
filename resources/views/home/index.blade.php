@@ -22,15 +22,13 @@
         <div class="container">
             <div class="banner-one__inner">
                 <div class="banner-one__content wow fadeInLeft" data-wow-delay="100ms">
-                    <div class="banner-one__content-sub-title">
-                        <h4>Social Media Marketing & Senior Influencer Marketing </h4>
-                    </div>
+                   
                     <div class="banner-one__content-title">
                         <h2><span>Nitin  Dhandore</span><br> Social Media Marketing Professional</h2>
                     </div>
                     <div class="banner-one__content-text">
                         <p>
-                            Social Media, Influencer Marketing & Video Production Professional with 5+ years of experience across digital agencies, political consulting, and freelance practice.
+                            Social Media, Influencer Marketing & Video Production Professional with 4 years of experience across digital agencies, political consulting, and freelance practice.
                         </p>
                     </div>
                     <ul class="banner-one__content-list list-unstyled">
@@ -136,7 +134,7 @@
                         </div>
                         <div class="about-one__img1-content">
                             <div class="about-one__img1-content-count">
-                                <h2 class="odometer" data-count="5">00</h2>
+                                <h2 class="odometer" data-count="4">00</h2>
                                 <span> </span>
                             </div>
                             <h3>Years of <br>Experience</h3>
@@ -169,7 +167,7 @@
                         <div class="about-one__content-title">
                             <h5>
                                  I am a Social Media and Influencer Marketing professional
-                                with 5+ years of experience across digital agencies,
+                                with 4 years of experience across digital agencies,
                                 freelance projects and campaign environments.
                             </h5>
                         </div>
@@ -239,6 +237,8 @@
                                         <span>Creator Network</span>: 100+ Creators
                                     </li>
                                 </ul> -->
+                               
+                                <p>One vision: <strong>Create. Connect. Grow.</strong></p>
                         </div>
                       
                     </div>
@@ -276,7 +276,7 @@
                         <span class="rs-date">2015</span>
                         <h5>Bachelor of Commerce (B.Com)</h5>
                         <p class="rs-org">Sabarmati University</p>
-                        <p class="rs-desc">Completed Bachelor of Commerce with a foundation in business, management and commercial practices.</p>
+                        <p class="rs-desc">Completed Bachelor of Commerce.</p>
                     </li>
 
                     <li class="rs-item">
@@ -311,17 +311,15 @@
                 </div>
 
                 <ul class="rs-timeline">
-
                     <li class="rs-item">
-                        <span class="rs-date">2025 – Present</span>
-                        <h5>Senior Operations Executive – Digital &amp; Influencer Campaigns</h5>
+                        <span class="rs-date">2025 –  2026</span>
+                        <h5>Social Media Executive </h5>
                         <p class="rs-org">Buzzwing Media &amp; Entertainment, Mumbai</p>
                         <p class="rs-desc">Leads end-to-end campaign delivery across 10+ client mandates, managing influencer strategy, creator partnerships, content approvals, media spend and performance reporting. Manages a network of 100+ creators and leads a 6+ member delivery team.</p>
                     </li>
-
                     <li class="rs-item">
                         <span class="rs-date">2023 – 2024</span>
-                        <h5>Influencer Marketing &amp; Social Media Manager</h5>
+                        <h5>Social Media Executive &amp; Influencer Marketing</h5>
                         <p class="rs-org">RewardPort, Mumbai</p>
                         <p class="rs-desc">Planned, negotiated and executed influencer campaigns for Nutorio, Suffderma and Tripxoxo Travel. Managed creator sourcing, negotiations, paid media budgets, campaign execution and performance reporting.</p>
                     </li>
@@ -334,9 +332,9 @@
                     </li>
 
                     <li class="rs-item">
-                        <span class="rs-date">2021</span>
+                        <span class="rs-date">2021 - 2022</span>
                         <h5>Social Media Executive – Political Campaigns</h5>
-                        <p class="rs-org">Cyberneeti Political Strategy Consulting Pvt. Ltd., Mumbai</p>
+                        <p class="rs-org">Cyberneeti Political Strategy Consulting Pvt. Ltd. Mumbai</p>
                         <p class="rs-desc">Executed cross-platform political campaigns across Instagram, Twitter/X, YouTube and Facebook. Managed real-time media monitoring, voter segmentation and regional digital communication.</p>
                     </li>
 
@@ -656,10 +654,10 @@
                             <h3>AI &amp; Productivity</h3>
                         </div>
                         <div class="stack-logos">
-                            <div class="stack-logo"><img src="{{ asset('images/tools/chatgpt.png') }}" alt="ChatGPT"><p>ChatGPT</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/claude.png') }}" alt="Claude"><p>Claude</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/perplexity.png') }}" alt="Perplexity"><p>Perplexity</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/notebooklm.png') }}" alt="NotebookLM"><p>NotebookLM</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/chatgpt.png') }}" alt="ChatGPT"><p>ChatGPT</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/claude.png') }}" alt="Claude"><p>Claude</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/perplexity.png') }}" alt="Perplexity"><p>Perplexity</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/notebooklm.png') }}" alt="NotebookLM"><p>NotebookLM</p></div>
                         </div>
                     </div>
 
@@ -670,10 +668,9 @@
                             <h3>Creative &amp; Content</h3>
                         </div>
                         <div class="stack-logos">
-                            <div class="stack-logo"><img src="{{ asset('images/tools/photoshop.png') }}" alt="Adobe Photoshop"><p>Adobe Photoshop</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/illustrator.png') }}" alt="Adobe Illustrator"><p>Adobe Illustrator</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/canva.png') }}" alt="Canva"><p>Canva</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/capcut.png') }}" alt="CapCut"><p>CapCut</p></div>
+       
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/canva.png') }}" alt="Canva"><p>Canva</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/capcut.png') }}" alt="CapCut"><p>CapCut</p></div>
                         </div>
                     </div>
 
@@ -684,11 +681,11 @@
                             <h3>Research &amp; Analytics</h3>
                         </div>
                         <div class="stack-logos">
-                            <div class="stack-logo"><img src="{{ asset('images/tools/google-analytics.png') }}" alt="Google Analytics"><p>Google Analytics</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/search-console.png') }}" alt="Google Search Console"><p>Google Search Console</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/google-trends.png') }}" alt="Google Trends"><p>Google Trends</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/meta-ad-library.png') }}" alt="Meta Ad Library"><p>Meta Ad Library</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/manus.png') }}" alt="Manus AI"><p>Manus AI</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/google-analytics.png') }}" alt="Google Analytics"><p>Google Analytics</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/search-console.png') }}" alt="Google Search Console"><p>Google Search Console</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/google-trends.png') }}" alt="Google Trends"><p>Google Trends</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/meta-ad-library.png') }}" alt="Meta Ad Library"><p>Meta Ad Library</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/manus.png') }}" alt="Manus AI"><p>Manus AI</p></div>
                         </div>
                     </div>
 
@@ -699,8 +696,8 @@
                             <h3>Performance Marketing</h3>
                         </div>
                         <div class="stack-logos">
-                            <div class="stack-logo"><img src="{{ asset('images/tools/meta-ads.png') }}" alt="Meta Ads"><p>Meta Ads</p></div>
-                            <div class="stack-logo"><img src="{{ asset('images/tools/google-ads.png') }}" alt="Google Ads"><p>Google Ads</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/meta-ad-library.png') }}" alt="Meta Ads"><p>Meta Ads</p></div>
+                            <div class="stack-logo"><img src="{{ asset('assets/images/tools/google-ads.png') }}" alt="Google Ads"><p>Google Ads</p></div>
                         </div>
                     </div>
 
@@ -718,7 +715,7 @@
 
                     <div class="cert-card">
                         <div class="cert-logo">
-                            <img src="{{ asset('images/tools/google-analytics.png') }}" alt="Google Analytics">
+                            <img src="{{ asset('assets/images/tools/google-analytics.png') }}" alt="Google Analytics">
                         </div>
                         <div class="cert-info">
                             <h4>Google Analytics</h4>
@@ -728,7 +725,7 @@
 
                     <div class="cert-card">
                         <div class="cert-logo">
-                            <img src="{{ asset('images/tools/linkedin.png') }}" alt="LinkedIn Marketing Labs">
+                            <img src="{{ asset('assets/images/tools/linkedin.png') }}" alt="LinkedIn Marketing Labs">
                         </div>
                         <div class="cert-info">
                             <h4>LinkedIn Marketing Labs</h4>
@@ -738,7 +735,7 @@
 
                     <div class="cert-card">
                         <div class="cert-logo">
-                            <img src="{{ asset('images/tools/google-g.png') }}" alt="Google Search Console">
+                            <img src="{{ asset('assets/images/tools/search-console.png') }}" alt="Google Search Console">
                         </div>
                         <div class="cert-info">
                             <h4>Google Search Console</h4>
@@ -1020,7 +1017,7 @@
 
                 <div class="dp-chips">
                     <span>100+ Creator Network</span>
-                    <span>5+ Yrs Exp.</span>
+                    <span>5 Yrs Exp.</span>
                 </div>
 
                 <p class="dp-desc">Branded content, collabs and campaign behind-the-scenes.</p>
@@ -1168,7 +1165,7 @@
 
 .dp-insta .dp-icon { background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); }
 .dp-yt .dp-icon    { background: linear-gradient(45deg, #e00000, #ff4d4d); }
-.dp-philo .dp-icon { background: #d3982d; }
+.dp-philo .dp-icon { background: #e40a2d; }
 
 .dp-insta .dp-watermark { color: #dc2743; }
 .dp-yt .dp-watermark    { color: #ff0000; }
@@ -1249,7 +1246,7 @@
 }
 .dp-philo .dp-head h3 { color: #fff; }
 .dp-philo .dp-head small { color: #aaa; }
-.dp-philo .dp-watermark { color: #d3982d; opacity: 0.1; }
+.dp-philo .dp-watermark { color: #e40a2d; opacity: 0.1; }
 
 .dp-steps {
     position: relative;
@@ -1282,7 +1279,7 @@
     height: 23px;
     min-width: 23px;
     border-radius: 50%;
-    background: #d3982d;
+    background: #e40a2d;
     color: #fff;
     font-size: 11px;
     display: flex;
@@ -1509,7 +1506,7 @@
             <div class="project-one__top">
                 <div class="section-title">
                     <div class="section-title__tagline">
-                        <p>Social Media & Creative Case Study</p>
+                        <h2 style="color:white;">Social Media & Creative Case Study</h2>
                         <div class="line2"></div>
                     </div>
                     <!-- <h2 class="section-title__title">Featured Portfolio</h2> -->
@@ -1870,196 +1867,616 @@
         </div>
     </div>
     <!-- End Project One -->
-    <!-- Start Faq Two -->
-    <section class="faq-two" style="padding:0px;">
-        <div class="container">
+     <style>
+        /* ===== Section background ===== */
+.project-one {
+    background: linear-gradient(135deg, #0f1117 0%, #1b1f2a 100%);
+    padding: 100px 0;
+}
+.project-one .section-title__tagline p {
+    color: #fff;
+}
 
-            <div class="section-title text-center">
-                <h2 class="section-title__title">The Process Behind Brand Growth?</h2>
-            </div>
+/* ===== Card ===== */
+.project-one__single {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+.project-one__single:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(228, 0, 43, 0.25);
+}
 
-            <div class="faq-two__content">
+/* ===== Image + hover overlay ===== */
+.project-one__single-img-box,
+.project-one__single-img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0;
+}
+.project-one__single-img img {
+    width: 100%;
+    display: block;
+    transition: transform .6s ease;
+}
+.project-one__single:hover .project-one__single-img img {
+    transform: scale(1.1);
+}
+.project-one__single-btn {
+    position: absolute !important;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: linear-gradient(135deg, rgba(228, 0, 43, 0.88), rgba(15, 17, 23, 0.92));
+    opacity: 0;
+    transform: none !important;
+    transition: opacity .4s ease;
+}
+.project-one__single:hover .project-one__single-btn {
+    opacity: 1;
+}
+.project-one__single-btn a {
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 8px 26px;
+    border-radius: 50px;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+.project-one__single-btn a:hover {
+    background: #fff;
+    color: #e4002b;
+}
 
-                <div class="accrodion-grp faq-two-accrodion" data-grp-name="faq-two-accrodion-1">
+/* ===== Content ===== */
+.project-one__single-content {
+    padding: 26px 26px 20px;
+    background: #fff;
+}
+.project-one__single-text h3,
+.project-one__single-text h3 a {
+    color: #111 !important;
+    font-size: 26px;
+    margin-bottom: 8px;
+    transition: color .3s ease;
+}
+.project-one__single-text h3 a:hover {
+    color: #e4002b !important;
+}
+.project-one__single-text p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
 
-                    <!-- 1 -->
-                    <div class="accrodion active">
-                        <div class="accrodion-title">
-                            <h4>DISCOVERY AND BRAND AUDIT</h4>
-                        </div>
+/* ===== Campaign info list ===== */
+.project-one__single-list ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 11px 0;
+    border-bottom: 1px dashed #e2e2e2;
+}
+.project-one__single-list ul li:last-child {
+    border-bottom: none;
+}
+.project-one__single-list h4 {
+    color: #888 !important;
+    font-size: 15px;
+    margin: 0;
+}
+.project-one__single-list h4.color {
+    color: #e4002b !important;
+    font-size: 16px;
+}
+.project-one__single-list p {
+    color: #111;
+    font-weight: 600;
+    margin: 0;
+}
+.project-one__single-list li:last-child p {
+    color: #e4002b;   /* Result highlight */
+}
 
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Study the brand</li>
-                                    <li>Analyze the audience</li>
-                                    <li>Find what works first</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
+/* ===== Nav arrows ===== */
+.project-one__nav {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 40px;
+}
+.project-one__nav-prev span,
+.project-one__nav-next span {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #fff;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+.project-one__nav-prev span:hover,
+.project-one__nav-next span:hover {
+    background: #e4002b;
+    border-color: #e4002b;
+    transform: scale(1.08);
+}
+.project-one__carousel {
+    padding: 20px 10px 30px;
+}
+     </style>
+<section class="process-section">
+    <div class="container">
 
-                    <!-- 2 -->
-                    <div class="accrodion">
-                        <div class="accrodion-title">
-                            <h4>CONTENT STRATEGY AND PILLARS</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Clear content direction</li>
-                                    <li>No random posting</li>
-                                    <li>Every post has a purpose</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 3 -->
-                    <div class="accrodion">
-                        <div class="accrodion-title">
-                            <h4>MONTHLY CONTENT CALENDAR</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Everything planned ahead</li>
-                                    <li>Organized workflow</li>
-                                    <li>Client-approved scheduling</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 4 -->
-                    <div class="accrodion">
-                        <div class="accrodion-title">
-                            <h4>CONTENT CREATION AND PUBLISHING</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Reels and Carousels</li>
-                                    <li>Engaging captions</li>
-                                    <li>Created to match the brand</li>
-                                    <li>Published at the right time</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 5 -->
-                    <div class="accrodion">
-                        <div class="accrodion-title">
-                            <h4>COMMUNITY MANAGEMENT</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Reply to comments</li>
-                                    <li>Handle DMs daily</li>
-                                    <li>Keep the audience active</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 6 -->
-                    <div class="accrodion">
-                        <div class="accrodion-title">
-                            <h4>MONTHLY REPORT AND STRATEGY REVIEW</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Track performance clearly</li>
-                                    <li>Measure growth monthly</li>
-                                    <li>Plan the next move smarter</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
+        <div class="section-title text-center">
+            <h2 class="section-title__title">The Process Behind Brand Growth?</h2>
         </div>
-    </section>
-    <!-- End Faq Two -->
-    <style>
-            .faq-two .process-list {
-            margin: 0;
-            padding: 0;
-            list-style: none;
-        }
 
-        .faq-two .process-list li {
-            position: relative;
-            color: #ffffff !important;
-            font-size: 16px;
-            line-height: 1.8;
-            padding-left: 24px;
-            margin-bottom: 8px;
-        }
+        <div class="process-wrap">
 
-        .faq-two .process-list li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            top: 0;
-            color: #d3982d;
-            font-weight: 700;
-        }
-    </style>
-     
-
-    <!-- infllunce -->
-       <div class="container" >
-        <div class="col-xl-12 wow fadeInLeft" data-wow-delay="100ms" style="margin:90px 0px;">
-            <div class="resume-one__single">
-
-                <div class="resume-one__single-title">
-                    <h2>INFLUENCER MARKETING</h2>
+            <!-- 1 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/step-1.png') }}" alt="Discovery and Brand Audit">
+                    </div>
+                    <span class="process-step__badge">01</span>
                 </div>
-
-                <ul class="resume-one__single-list">
-
-                    <li class="resume-one__single-item">
-                        <h5>INFLUENCER MARKETING IS NOT ABOUT FOLLOWERS. IT'S ABOUT INFLUENCE.</h5>
-
-                        <p class="one" style="color:white">
-                           A creator is not just a media channel — they’re a connection to a community.
-                            A follower count is not a campaign strategy — relevance is.
-                            A collaboration is not just a post — it’s a brand experience.
-                            And an influencer campaign? It’s not just about reach. It’s about the right audience taking notice.
-                        </p>
-
-                        <p class="two" style="color:white">
-                            Most brands choose influencers based on numbers. The ones that win choose creators based on relevance, credibility, content, and audience fit.
-                        </p>
-                        <p class="three" style="color:white">
-                           That’s the difference between an influencer collaboration and an influencer marketing strategy.
-                        </p>
-                    </li>
-
-                    
-
-                </ul>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 01</span>
+                    <h3>DISCOVERY AND BRAND AUDIT</h3>
+                    <ul class="process-list">
+                        <li>Study the brand</li>
+                        <li>Analyze the audience</li>
+                        <li>Find what works first</li>
+                    </ul>
+                </div>
             </div>
+
+            <!-- 2 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/step-2.png') }}" alt="Content Strategy and Pillars">
+                    </div>
+                    <span class="process-step__badge">02</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 02</span>
+                    <h3>CONTENT STRATEGY AND PILLARS</h3>
+                    <ul class="process-list">
+                        <li>Clear content direction</li>
+                        <li>No random posting</li>
+                        <li>Every post has a purpose</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/step-3.png') }}" alt="Monthly Content Calendar">
+                    </div>
+                    <span class="process-step__badge">03</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 03</span>
+                    <h3>MONTHLY CONTENT CALENDAR</h3>
+                    <ul class="process-list">
+                        <li>Everything planned ahead</li>
+                        <li>Organized workflow</li>
+                        <li>Client-approved scheduling</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/step-4.png') }}" alt="Content Creation and Publishing">
+                    </div>
+                    <span class="process-step__badge">04</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 04</span>
+                    <h3>CONTENT CREATION AND PUBLISHING</h3>
+                    <ul class="process-list">
+                        <li>Reels and Carousels</li>
+                        <li>Engaging captions</li>
+                        <li>Created to match the brand</li>
+                        <li>Published at the right time</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/step-5.png') }}" alt="Community Management">
+                    </div>
+                    <span class="process-step__badge">05</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 05</span>
+                    <h3>COMMUNITY MANAGEMENT</h3>
+                    <ul class="process-list">
+                        <li>Reply to comments</li>
+                        <li>Handle DMs daily</li>
+                        <li>Keep the audience active</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/step-6.png') }}" alt="Monthly Report and Strategy Review">
+                    </div>
+                    <span class="process-step__badge">06</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 06</span>
+                    <h3>MONTHLY REPORT AND STRATEGY REVIEW</h3>
+                    <ul class="process-list">
+                        <li>Track performance clearly</li>
+                        <li>Measure growth monthly</li>
+                        <li>Plan the next move smarter</li>
+                    </ul>
+                </div>
+            </div>
+
         </div>
     </div>
+</section>
+<style>
+:root { --brand: #e40a2d; }
+
+.process-section { padding: 40px 0 60px; overflow: hidden; }
+.process-wrap { margin-top: 40px; }
+
+/* ===== Row ===== */
+.process-step {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+    padding: 50px 0;
+}
+
+/* ===== Alternate (even rows: image right, content left) ===== */
+.process-step:nth-child(even) .process-step__img { order: 2; }
+.process-step:nth-child(even) .process-step__content { order: 1; }
+
+/* ===== Image side ===== */
+.process-step__img {
+    position: relative;
+    perspective: 1000px;
+}
+.process-step__img::before {
+    content: "";
+    position: absolute;
+    inset: 24px -18px -18px 24px;
+    border: 2px solid var(--brand);
+    border-radius: 22px;
+    z-index: 0;
+    transition: transform .5s ease;
+}
+.process-step__img:hover::before { transform: translate(8px, 8px); }
+
+.process-step:nth-child(even) .process-step__img::before {
+    inset: 24px 24px -18px -18px;
+}
+.process-step:nth-child(even) .process-step__img:hover::before {
+    transform: translate(-8px, 8px);
+}
+
+.process-step__tilt {
+    position: relative;
+    z-index: 1;
+    border-radius: 22px;
+    overflow: hidden;
+    background: #111;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, .28);
+    transform-style: preserve-3d;
+    transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    transition: transform .25s ease-out, box-shadow .4s ease;
+    will-change: transform;
+}
+.process-step__tilt img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform .8s ease;
+}
+.process-step__img:hover .process-step__tilt img { transform: scale(1.06); }
+.process-step__img:hover .process-step__tilt {
+    box-shadow: 0 40px 80px rgba(228, 10, 45, .30);
+}
+
+/* floating number badge */
+.process-step__badge {
+    position: absolute;
+    top: -22px;
+    left: -22px;
+    z-index: 3;
+    width: 74px;
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #0f0f0f;
+    color: var(--brand);
+    font-size: 26px;
+    font-weight: 700;
+    border: 3px solid var(--brand);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .35);
+    animation: pFloat 4s ease-in-out infinite;
+}
+.process-step:nth-child(even) .process-step__badge {
+    left: auto;
+    right: -22px;
+}
+@keyframes pFloat {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-10px); }
+}
+
+/* ===== Content side ===== */
+.process-step__tag {
+    display: inline-block;
+    padding: 6px 18px;
+    margin-bottom: 18px;
+    border-radius: 50px;
+    background: rgba(228, 10, 45, .10);
+    color: var(--brand);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.process-step__content h3 {
+    font-size: clamp(30px, 3.6vw, 52px);
+    line-height: 1.1;
+    color: #0f0f0f;
+    margin: 0 0 26px;
+    position: relative;
+    padding-bottom: 20px;
+}
+.process-step__content h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 4px;
+    border-radius: 4px;
+    background: var(--brand);
+    transition: width 1s ease .6s;
+}
+.process-step.in-view .process-step__content h3::after { width: 90px; }
+
+.process-step .process-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.process-step .process-list li {
+    position: relative;
+    padding-left: 46px;
+    margin-bottom: 16px;
+    font-size: clamp(18px, 1.9vw, 26px);
+    line-height: 1.4;
+    color: #222 !important;
+    opacity: 0;
+    transform: translateX(30px);
+    transition: opacity .6s ease, transform .6s ease;
+}
+.process-step:nth-child(even) .process-list li { transform: translateX(-30px); }
+
+.process-step .process-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--brand);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+}
+.process-step.in-view .process-list li { opacity: 1; transform: none; }
+.process-step.in-view .process-list li:nth-child(1) { transition-delay: .45s; }
+.process-step.in-view .process-list li:nth-child(2) { transition-delay: .65s; }
+.process-step.in-view .process-list li:nth-child(3) { transition-delay: .85s; }
+.process-step.in-view .process-list li:nth-child(4) { transition-delay: 1.05s; }
+
+/* ===== Scroll reveal ===== */
+.reveal-left, .reveal-right {
+    opacity: 0;
+    transition: opacity .9s ease, transform .9s cubic-bezier(.2, .7, .2, 1);
+}
+.reveal-left  { transform: translateX(-80px) scale(.95); }
+.reveal-right { transform: translateX(80px); }
+
+/* even rows: opposite direction */
+.process-step:nth-child(even) .reveal-left  { transform: translateX(80px) scale(.95); }
+.process-step:nth-child(even) .reveal-right { transform: translateX(-80px); }
+
+.process-wrap .process-step.in-view .reveal-left,
+.process-wrap .process-step.in-view .reveal-right { opacity: 1; transform: none; }
+
+/* ===== Responsive ===== */
+@media (max-width: 991px) {
+    .process-step { gap: 40px; padding: 36px 0; }
+}
+@media (max-width: 767px) {
+    .process-step { grid-template-columns: 1fr; gap: 34px; }
+
+    .process-step:nth-child(even) .process-step__img,
+    .process-step:nth-child(even) .process-step__content { order: 0; }
+
+    .process-step__img,
+    .process-step:nth-child(even) .process-step__img { margin: 0 14px 0 22px; }
+
+    .process-step__img::before,
+    .process-step:nth-child(even) .process-step__img::before { inset: 16px -12px -12px 16px; }
+    .process-step:nth-child(even) .process-step__img:hover::before { transform: translate(8px, 8px); }
+
+    .process-step__badge,
+    .process-step:nth-child(even) .process-step__badge {
+        width: 58px; height: 58px; font-size: 20px;
+        top: -18px; left: -18px; right: auto;
+    }
+
+    .process-step .reveal-left,
+    .process-step .reveal-right,
+    .process-step:nth-child(even) .reveal-left,
+    .process-step:nth-child(even) .reveal-right { transform: translateY(50px); }
+
+    .process-step .process-list li,
+    .process-step:nth-child(even) .process-list li { transform: translateX(30px); }
+    .process-wrap .process-step.in-view .process-list li { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .process-step__badge { animation: none; }
+    .reveal-left, .reveal-right, .process-list li { transition: none; opacity: 1 !important; transform: none !important; }
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Scroll reveal
+    var steps = document.querySelectorAll(".process-step");
+    if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (e.isIntersecting) {
+                    e.target.classList.add("in-view");
+                    io.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.25 });
+        steps.forEach(function (s) { io.observe(s); });
+    } else {
+        steps.forEach(function (s) { s.classList.add("in-view"); });
+    }
+
+    // 3D tilt (sirf mouse wale devices pe)
+    if (window.matchMedia("(hover: hover)").matches) {
+        document.querySelectorAll(".process-step__img").forEach(function (box) {
+            var tilt = box.querySelector(".process-step__tilt");
+            box.addEventListener("mousemove", function (e) {
+                var r = box.getBoundingClientRect();
+                var x = (e.clientX - r.left) / r.width - 0.5;
+                var y = (e.clientY - r.top) / r.height - 0.5;
+                tilt.style.setProperty("--ry", (x * 14) + "deg");
+                tilt.style.setProperty("--rx", (-y * 14) + "deg");
+            });
+            box.addEventListener("mouseleave", function () {
+                tilt.style.setProperty("--rx", "0deg");
+                tilt.style.setProperty("--ry", "0deg");
+            });
+        });
+    }
+});
+</script>
+     <!-- Influencer Positioning Start -->
+<section class="sp-section">
+    <div class="container">
+
+        <div class="section-title text-center">
+            <div class="section-title__tagline">
+                <div class="line1"></div>
+                <p>Influencer Marketing</p>
+                <div class="line2"></div>
+            </div>
+            <h2 class="section-title__title">Influencer Marketing Is Not About Followers. It's About Influence.</h2>
+        </div>
+
+        <div class="sp-grid">
+
+            <div class="sp-card">
+                <span class="sp-num">01</span>
+                <small>A Creator</small>
+                <del>A Media Channel</del>
+                <h3>A Connection To A Community</h3>
+            </div>
+
+            <div class="sp-card">
+                <span class="sp-num">02</span>
+                <small>Follower Count</small>
+                <del>A Campaign Strategy</del>
+                <h3>Relevance</h3>
+            </div>
+
+            <div class="sp-card">
+                <span class="sp-num">03</span>
+                <small>A Collaboration</small>
+                <del>Just A Post</del>
+                <h3>A Brand Experience</h3>
+            </div>
+
+            <div class="sp-card">
+                <span class="sp-num">04</span>
+                <small>A Campaign</small>
+                <del>Just Reach</del>
+                <h3>The Right Audience Taking Notice</h3>
+            </div>
+
+        </div>
+
+        <div class="sp-bottom">
+            <p>
+                Most brands choose influencers based on numbers.
+                The ones that win choose creators based on
+                <b>relevance, credibility, content, and audience fit</b>.
+            </p>
+            <span>Collaboration vs. Strategy</span>
+        </div>
+
+        <div class="sp-bottom" style="margin-top:12px;">
+            <p>
+                That's the difference between an influencer collaboration
+                and an influencer <b>marketing strategy</b>.
+            </p>
+        </div>
+
+    </div>
+</section>
+<!-- Influencer Positioning End -->
+
     <!-- Start Project One -->
     <div class="project-one" id="portfolio">
         <div class="container">
             <div class="project-one__top">
                 <div class="section-title">
                     <div class="section-title__tagline">
-                        <p>INFLUENCER CAMPAIGNS & CASE STUDY</p>
+                        <h2 style="color:#fff">INFLUENCER CAMPAIGNS & CASE STUDY</h2>
                         <div class="line2"></div>
                     </div>
                     <!-- <h2 class="section-title__title">Featured Portfolio</h2> -->
@@ -2421,198 +2838,1036 @@
     </div>
     <!-- End Project One -->
       <!-- Start Faq Two -->
-    <!-- Start Faq Two -->
-    <section class="faq-two" style="padding:0px;">
+<section class="process-section">
+    <div class="container">
 
-        <div class="container">
+        <div class="section-title text-center">
+            <h2 class="section-title__title">The Process Behind Influencer Campaigns</h2>
+        </div>
 
-            <div class="section-title text-center">
-                <h2 class="section-title__title">The Process Behind Influencer Campaigns</h2>
+        <div class="process-wrap">
+
+            <!-- 1 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/influencer-step-1.jpg') }}" alt="Discovery and Brand Understanding">
+                    </div>
+                    <span class="process-step__badge">01</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 01</span>
+                    <h3>DISCOVERY AND BRAND UNDERSTANDING</h3>
+                    <ul class="process-list">
+                        <li>Study the brand</li>
+                        <li>Understand the campaign objective</li>
+                        <li>Identify the target audience</li>
+                    </ul>
+                </div>
             </div>
 
-            <div class="faq-two__content">
-
-                <div class="accrodion-grp faq-two-accrodion" data-grp-name="faq-two-accrodion-1">
-
-                    <!-- 1 -->
-                    <div class="accrodion active">
-
-                        <div class="accrodion-title">
-                            <h4>DISCOVERY AND BRAND UNDERSTANDING</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Study the brand</li>
-                                    <li>Understand the campaign objective</li>
-                                    <li>Identify the target audience</li>
-                                </ul>
-                            </div>
-                        </div>
-
+            <!-- 2 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/influencer-step-2.jpg') }}" alt="Creator Discovery and Shortlisting">
                     </div>
+                    <span class="process-step__badge">02</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 02</span>
+                    <h3>CREATOR DISCOVERY AND SHORTLISTING</h3>
+                    <ul class="process-list">
+                        <li>Find relevant creators</li>
+                        <li>Analyze their niche and audience</li>
+                        <li>Shortlist creators based on brand fit</li>
+                    </ul>
+                </div>
+            </div>
 
-                    <!-- 2 -->
-                    <div class="accrodion">
-
-                        <div class="accrodion-title">
-                            <h4>CREATOR DISCOVERY AND SHORTLISTING</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Find relevant creators</li>
-                                    <li>Analyze their niche and audience</li>
-                                    <li>Shortlist creators based on brand fit</li>
-                                </ul>
-                            </div>
-                        </div>
-
+            <!-- 3 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/influencer-step-3.jpg') }}" alt="Influencer Audit and Creator Matching">
                     </div>
+                    <span class="process-step__badge">03</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 03</span>
+                    <h3>INFLUENCER AUDIT AND CREATOR MATCHING</h3>
+                    <ul class="process-list">
+                        <li>Look beyond follower count</li>
+                        <li>Analyze audience demographics</li>
+                        <li>Check engagement and content quality</li>
+                        <li>Understand location and audience relevance</li>
+                        <li>Match the right creator with the right campaign</li>
+                    </ul>
+                </div>
+            </div>
 
-                    <!-- 3 -->
-                    <div class="accrodion">
-
-                        <div class="accrodion-title">
-                            <h4>INFLUENCER AUDIT AND CREATOR MATCHING</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Look beyond follower count</li>
-                                    <li>Analyze audience demographics</li>
-                                    <li>Check engagement and content quality</li>
-                                    <li>Understand location and audience relevance</li>
-                                    <li>Match the right creator with the right campaign</li>
-                                </ul>
-                            </div>
-                        </div>
-
+            <!-- 4 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/influencer-step-4.jpg') }}" alt="Campaign Strategy and Creator Brief">
                     </div>
+                    <span class="process-step__badge">04</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 04</span>
+                    <h3>CAMPAIGN STRATEGY AND CREATOR BRIEF</h3>
+                    <ul class="process-list">
+                        <li>Clear campaign direction</li>
+                        <li>No random collaborations</li>
+                        <li>Every creator has a purpose</li>
+                    </ul>
+                </div>
+            </div>
 
-                    <!-- 4 -->
-                    <div class="accrodion">
-
-                        <div class="accrodion-title">
-                            <h4>CAMPAIGN STRATEGY AND CREATOR BRIEF</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Clear campaign direction</li>
-                                    <li>No random collaborations</li>
-                                    <li>Every creator has a purpose</li>
-                                </ul>
-                            </div>
-                        </div>
-
+            <!-- 5 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/influencer-step-5.jpg') }}" alt="Content Creation and Campaign Execution">
                     </div>
+                    <span class="process-step__badge">05</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 05</span>
+                    <h3>CONTENT CREATION AND CAMPAIGN EXECUTION</h3>
+                    <ul class="process-list">
+                        <li>Reels and Stories</li>
+                        <li>Posts and UGC</li>
+                        <li>Created to feel authentic to the creator</li>
+                        <li>Aligned with the brand and campaign objective</li>
+                    </ul>
+                </div>
+            </div>
 
-                    <!-- 5 -->
-                    <div class="accrodion">
-
-                        <div class="accrodion-title">
-                            <h4>CONTENT CREATION AND CAMPAIGN EXECUTION</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Reels and Stories</li>
-                                    <li>Posts and UGC</li>
-                                    <li>Created to feel authentic to the creator</li>
-                                    <li>Aligned with the brand and campaign objective</li>
-                                </ul>
-                            </div>
-                        </div>
-
+            <!-- 6 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/influencer-step-6.jpg') }}" alt="Creator Coordination and Management">
                     </div>
+                    <span class="process-step__badge">06</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 06</span>
+                    <h3>CREATOR COORDINATION AND MANAGEMENT</h3>
+                    <ul class="process-list">
+                        <li>Communicate with creators</li>
+                        <li>Manage deliverables</li>
+                        <li>Coordinate content approvals</li>
+                        <li>Track publishing schedules</li>
+                    </ul>
+                </div>
+            </div>
 
-                    <!-- 6 -->
-                    <div class="accrodion">
-
-                        <div class="accrodion-title">
-                            <h4>CREATOR COORDINATION AND MANAGEMENT</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Communicate with creators</li>
-                                    <li>Manage deliverables</li>
-                                    <li>Coordinate content approvals</li>
-                                    <li>Track publishing schedules</li>
-                                </ul>
-                            </div>
-                        </div>
-
+            <!-- 7 -->
+            <div class="process-step">
+                <div class="process-step__img reveal-left">
+                    <div class="process-step__tilt">
+                        <img src="{{ asset('assets/images/process/influencer-step-7.jpg') }}" alt="Campaign Report and Strategy Review">
                     </div>
-
-                    <!-- 7 -->
-                    <div class="accrodion">
-
-                        <div class="accrodion-title">
-                            <h4>CAMPAIGN REPORT AND STRATEGY REVIEW</h4>
-                        </div>
-
-                        <div class="accrodion-content">
-                            <div class="inner">
-                                <ul class="process-list">
-                                    <li>Track campaign performance clearly</li>
-                                    <li>Measure reach, views, and engagement</li>
-                                    <li>Understand what worked</li>
-                                    <li>Plan the next campaign smarter</li>
-                                </ul>
-                            </div>
-                        </div>
-
-                    </div>
-
+                    <span class="process-step__badge">07</span>
+                </div>
+                <div class="process-step__content reveal-right">
+                    <span class="process-step__tag">Step 07</span>
+                    <h3>CAMPAIGN REPORT AND STRATEGY REVIEW</h3>
+                    <ul class="process-list">
+                        <li>Track campaign performance clearly</li>
+                        <li>Measure reach, views, and engagement</li>
+                        <li>Understand what worked</li>
+                        <li>Plan the next campaign smarter</li>
+                    </ul>
                 </div>
             </div>
 
         </div>
-    </section>
-<!-- End Faq Two -->
-    <!-- End Faq Two -->
-     <style>
-            .faq-two .process-list {
-                margin: 0;
-                padding: 0;
-                list-style: none;
-            }
+    </div>
+</section>
+<!-- Performance Marketing Start -->
+<section class="pm-section">
+    <div class="container">
 
-            .faq-two .process-list li {
-                position: relative;
-                color: #ffffff !important;
-                font-size: 16px;
-                line-height: 1.8;
-                padding-left: 24px;
-                margin-bottom: 8px;
-            }
+        <div class="section-title text-center">
+            <div class="section-title__tagline">
+                <div class="line1"></div>
+                <p>Performance Marketing</p>
+                <div class="line2"></div>
+            </div>
 
-            .faq-two .process-list li::before {
-                content: "✓";
-                position: absolute;
-                left: 0;
-                top: 0;
-                color: #d3982d;
-                font-weight: 700;
-            }
+            <h2 class="section-title__title">Performance Marketing</h2>
 
-            .faq-two .accrodion-content .inner {
-                color: #ffffff !important;
-            }
+            <h4 class="pm-sub">
+                Bad ads waste your money. <span>Great ads make it back.</span>
+            </h4>
 
-            .faq-two .accrodion-content .inner li {
-                color: #ffffff !important;
-            }
-     </style>
+            <p class="pm-text">
+                Most brands don't have an ad problem, they have a strategy problem.
+                The right creative, the right audience, the right offer. That's the
+                difference between burning budget and building revenue. That's
+                performance marketing done right.
+            </p>
+        </div>
 
+        <div class="pm-marquee">
+            <div class="pm-track" id="pmTrack">
+                <div class="pm-group">
+                    <div class="pm-logo"><img  src="{{ asset('assets/images/tools/meta-ad-library.png') }}" alt="Meta Ads Manager"><p>Meta Ads Manager</p></div>
+                    <div class="pm-logo"><img src="{{ asset('assets/images/tools/google-ads.png') }}" alt="Google Ads"><p>Google Ads</p></div>
+                    <div class="pm-logo"><img src="{{ asset('assets/images/tools/chatgpt.png') }}" alt="ChatGPT"><p>ChatGPT</p></div>
+                    <div class="pm-logo"><img src="{{ asset('assets/images/tools/claude.png') }}" alt="Claude AI"><p>Claude AI</p></div>
+                    <div class="pm-logo"><img src="{{ asset('assets/images/tools/manus.png') }}" alt="Manus AI"><p>Manus AI</p></div>
+                    <div class="pm-logo"><img src="{{ asset('assets/images/tools/canva.png') }}" alt="Canva"><p>Canva</p></div>
+                    <div class="pm-logo"><img src="{{ asset('assets/images/tools/capcut.png') }}" alt="CapCut"><p>CapCut</p></div>
+                    <div class="pm-logo"><img src="{{ asset('assets/images/tools/google-analytics.png') }}" alt="Google Analytics"><p>Google Analytics</p></div>
+                    <div class="pm-logo"><img src="{{ asset('assets/images/tools/meta-manager.png') }}" alt="Meta Ads Library"><p>Meta Ads Library</p></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- Performance Marketing End -->
+
+<style>
+.pm-section, .pm-section * { box-sizing: border-box; }
+.pm-section { padding: 60px 0; overflow: hidden; }
+
+.pm-sub {
+    margin: 14px 0 12px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #111;
+}
+.pm-sub span { color: #e40a2d; }
+
+.pm-text {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #111;
+}
+
+/* ---------- Marquee ---------- */
+.pm-marquee {
+    position: relative;
+    margin-top: 40px;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+            mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+.pm-track {
+    display: flex;
+    width: max-content;
+    animation: pmScroll 35s linear infinite;
+}
+.pm-marquee:hover .pm-track { animation-play-state: paused; }
+
+.pm-group {
+    display: flex;
+    gap: 16px;
+    padding: 10px 8px 18px;
+}
+.pm-group + .pm-group { padding-left: 0; }
+
+.pm-logo {
+    width: 130px;
+    min-width: 130px;
+    padding: 18px 8px 14px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+.pm-logo:hover {
+    transform: translateY(-6px);
+    border-color: #e40a2d;
+    box-shadow: 0 14px 28px rgba(228,10,45,0.14);
+}
+.pm-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px;
+}
+.pm-logo p {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #222;
+}
+
+@keyframes pmScroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 767px) {
+    .pm-section { padding: 40px 0; }
+    .pm-sub { font-size: 15px; }
+    .pm-text { font-size: 13.5px; }
+    .pm-marquee { margin-top: 28px; }
+    .pm-logo { width: 105px; min-width: 105px; padding: 14px 6px 12px; border-radius: 14px; }
+    .pm-logo img { width: 38px; height: 38px; }
+    .pm-logo p { font-size: 11px; }
+    .pm-track { animation-duration: 28s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pm-track { animation: none; }
+    .pm-marquee { overflow-x: auto; }
+}
+@media (hover: none) {
+    .pm-logo:hover { transform: none; }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    var track = document.getElementById('pmTrack');
+    if (!track) return;
+    var group = track.querySelector('.pm-group');
+    track.appendChild(group.cloneNode(true));
+});
+</script>
+<!-- Ad Breakdown Start -->
+<section class="ab-section">
+    <div class="container">
+
+        <div class="section-title text-center">
+            <div class="section-title__tagline">
+                <div class="line1"></div>
+                <p>The Breakdown</p>
+                <div class="line2"></div>
+            </div>
+            <h2 class="section-title__title">Creative Decides The Result</h2>
+            <p class="ab-intro">
+                A marketer builds a campaign through layers: budgets, audiences,
+                placements, objectives. The audience sees none of it. They see one
+                thing: your creative. A poster. A reel. A visual. Three seconds.
+                That's where every campaign is won or lost, before the strategy
+                even gets a chance to work.
+            </p>
+        </div>
+
+        <!-- BAD -->
+        <div class="ab-block ab-bad">
+            <div class="ab-label">
+                <span class="ab-badge"><i class="fas fa-times"></i></span>
+                <div>
+                    <small>Don't do this</small>
+                    <h3>The Example Of The Bad Real Estate AD Creative</h3>
+                </div>
+            </div>
+
+            <div class="ab-grid">
+                <div class="ab-img"><img src="{{ asset('assets/images/ads/bad-1.png') }}" alt="Bad real estate ad 1"></div>
+                <div class="ab-img"><img src="{{ asset('assets/images/ads/bad-2.png') }}" alt="Bad real estate ad 2"></div>
+                <div class="ab-img"><img src="{{ asset('assets/images/ads/bad-3.png') }}" alt="Bad real estate ad 3"></div>
+            </div>
+        </div>
+        <div class="ab-bottom">
+            <div class="ab-bottom__icon"><i class="fas fa-bolt"></i></div>
+            <h4>
+               What Your Audience Sees in 3 Seconds Noisy. Overwhelming. Generic. They scroll past before they even read the headline.
+            </h4>
+        </div>
+
+        <!-- GOOD -->
+        <div class="ab-block ab-good">
+            <div class="ab-label">
+                <span class="ab-badge"><i class="fas fa-check"></i></span>
+                <div>
+                    <small>Do this instead</small>
+                    <h3>The Example Of The Good Real Estate AD Creative</h3>
+                </div>
+            </div>
+
+            <div class="ab-grid">
+                <div class="ab-img"><img src="{{ asset('assets/images/ads/good-1.jpg') }}" alt="Good real estate ad 1"></div>
+                <div class="ab-img"><img src="{{ asset('assets/images/ads/good-2.jpg') }}" alt="Good real estate ad 2"></div>
+                <div class="ab-img"><img src="{{ asset('assets/images/ads/good-3.jpg') }}" alt="Good real estate ad 3"></div>
+            </div>
+        </div>
+
+        <!-- Closing -->
+        <div class="ab-bottom">
+            <div class="ab-bottom__icon"><i class="fas fa-bolt"></i></div>
+            <h4>
+                Built to Stop the Scroll. <span>Built to Convert.</span>
+                Each creative is designed with one goal: results.
+            </h4>
+        </div>
+
+    </div>
+</section>
+<!-- Ad Breakdown End -->
+
+<style>
+.ab-section, .ab-section * { box-sizing: border-box; }
+.ab-section { padding: 60px 0; }
+
+.ab-intro {
+    max-width: 780px;
+    margin: 14px auto 0;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #111;
+}
+
+.ab-block {
+    margin-top: 40px;
+    padding: 24px;
+    border-radius: 20px;
+    background: #fff;
+    border: 1px solid #ececec;
+    position: relative;
+    overflow: hidden;
+}
+.ab-block::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+}
+.ab-bad::before  { background: linear-gradient(90deg, #e40a2d, #ff7a7a); }
+.ab-good::before { background: linear-gradient(90deg, #1fa855, #6fdc9a); }
+
+/* ---------- Label ---------- */
+.ab-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+.ab-badge {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 17px;
+}
+.ab-bad .ab-badge  { background: #e40a2d; box-shadow: 0 8px 18px rgba(228,10,45,0.3); }
+.ab-good .ab-badge { background: #1fa855; box-shadow: 0 8px 18px rgba(31,168,85,0.3); }
+
+.ab-label small {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.ab-bad .ab-label small  { color: #e40a2d; }
+.ab-good .ab-label small { color: #1fa855; }
+
+.ab-label h3 {
+    margin: 2px 0 0;
+    font-size: 24px;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 1.2;
+    color: #111;
+}
+
+/* ---------- Images ---------- */
+.ab-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.ab-img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    aspect-ratio: 1300 / 1921;
+    background: #fff;
+    border: 2px solid transparent;
+    transition: all 0.35s ease;
+}
+
+.ab-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+.ab-img:hover img { transform: scale(1.04); }
+
+.ab-bad .ab-img  { border-color: rgba(228,10,45,0.25); }
+.ab-good .ab-img { border-color: rgba(31,168,85,0.25); }
+.ab-bad .ab-img:hover  { border-color: #e40a2d; box-shadow: 0 16px 34px rgba(228,10,45,0.18); }
+.ab-good .ab-img:hover { border-color: #1fa855; box-shadow: 0 16px 34px rgba(31,168,85,0.2); }
+
+/* ---------- Bottom ---------- */
+.ab-bottom {
+    margin-top: 30px;
+    padding: 24px 30px;
+    border-radius: 16px;
+    background: #171717;
+    border-left: 4px solid #e40a2d;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.ab-bottom__icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e40a2d;
+    color: #fff;
+    font-size: 20px;
+}
+.ab-bottom h4 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #fff;
+}
+.ab-bottom h4 span { color: #e40a2d; }
+
+/* ---------- Tablet ---------- */
+@media (max-width: 991px) {
+    .ab-grid { gap: 12px; }
+    .ab-label h3 { font-size: 20px; }
+    .ab-block { padding: 18px; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 767px) {
+    .ab-section { padding: 40px 0; }
+    .ab-intro { font-size: 13.5px; }
+    .ab-block { margin-top: 28px; padding: 16px 14px; border-radius: 16px; }
+    .ab-label { gap: 10px; margin-bottom: 14px; }
+    .ab-badge { width: 36px; height: 36px; min-width: 36px; font-size: 15px; }
+    .ab-label h3 { font-size: 15px; }
+
+    /* mobile pe swipe slider */
+    .ab-grid {
+        display: flex;
+        overflow-x: auto;
+        gap: 12px;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 6px;
+        -webkit-overflow-scrolling: touch;
+    }
+    .ab-img {
+    flex: 0 0 72%;
+    scroll-snap-align: center;
+    aspect-ratio: 1300 / 1921;
+}
+
+    .ab-bottom { padding: 16px; gap: 12px; align-items: flex-start; }
+    .ab-bottom__icon { width: 40px; height: 40px; min-width: 40px; font-size: 16px; }
+    .ab-bottom h4 { font-size: 15px; }
+}
+
+@media (hover: none) {
+    .ab-img:hover img { transform: none; }
+}
+</style>
+<!-- Ad Copy Start -->
+<section class="ac-section">
+    <div class="container">
+
+        <div class="section-title text-center">
+            <div class="section-title__tagline">
+                <div class="line1"></div>
+                <p>Ad Copy</p>
+                <div class="line2"></div>
+            </div>
+            <h2 class="section-title__title">Hook, Body and CTA</h2>
+
+            <div class="ac-steps">
+                <span><b>1</b> Hook</span>
+                <i class="fas fa-arrow-right"></i>
+                <span><b>2</b> Body</span>
+                <i class="fas fa-arrow-right"></i>
+                <span><b>3</b> CTA</span>
+            </div>
+        </div>
+
+        <div class="ac-grid">
+
+            <div class="ac-card">
+                <div class="ac-img">
+                    <img src="{{ asset('images/adcopy/adcopy-1.jpg') }}" alt="Ad copy example 1">
+                </div>
+                <div class="ac-meta">
+                    <span class="ac-num">01</span>
+                    <h4>Ad Copy Example</h4>
+                </div>
+            </div>
+
+            <div class="ac-card">
+                <div class="ac-img">
+                    <img src="{{ asset('images/adcopy/adcopy-2.jpg') }}" alt="Ad copy example 2">
+                </div>
+                <div class="ac-meta">
+                    <span class="ac-num">02</span>
+                    <h4>Ad Copy Example</h4>
+                </div>
+            </div>
+
+            <div class="ac-card">
+                <div class="ac-img">
+                    <img src="{{ asset('images/adcopy/adcopy-3.jpg') }}" alt="Ad copy example 3">
+                </div>
+                <div class="ac-meta">
+                    <span class="ac-num">03</span>
+                    <h4>Ad Copy Example</h4>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!-- Ad Copy End -->
+
+<style>
+.ac-section, .ac-section * { box-sizing: border-box; }
+.ac-section { padding: 60px 0; }
+
+/* ---------- Steps ---------- */
+.ac-steps {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+.ac-steps span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px 6px 6px;
+    border-radius: 50px;
+    background: #171717;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+.ac-steps span b {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #e40a2d;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ac-steps i {
+    font-size: 12px;
+    color: #e40a2d;
+}
+
+/* ---------- Grid ---------- */
+.ac-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.ac-card {
+    min-width: 0;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    transition: all 0.35s ease;
+}
+.ac-card:hover {
+    transform: translateY(-6px);
+    border-color: #e40a2d;
+    box-shadow: 0 18px 40px rgba(228,10,45,0.12);
+}
+
+.ac-img {
+    overflow: hidden;
+    border-radius: 12px;
+    aspect-ratio: 6 / 5;
+    background: #0b0b0b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ac-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.5s ease;
+}
+.ac-card:hover .ac-img img { transform: scale(1.04); }
+
+.ac-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 6px 4px;
+}
+.ac-num {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1;
+    color: #e40a2d;
+}
+.ac-meta h4 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #111;
+}
+
+/* ---------- Tablet: swipe slider ---------- */
+@media (max-width: 991px) {
+    .ac-grid {
+        display: flex;
+        overflow-x: auto;
+        gap: 16px;
+        scroll-snap-type: x mandatory;
+        padding: 6px 4px 14px;
+        margin-top: 30px;
+        -webkit-overflow-scrolling: touch;
+    }
+    .ac-card {
+        flex: 0 0 55%;
+        scroll-snap-align: center;
+    }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 767px) {
+    .ac-section { padding: 40px 0; }
+    .ac-steps { gap: 6px; }
+    .ac-steps span { font-size: 11px; padding: 5px 12px 5px 5px; }
+    .ac-steps span b { width: 20px; height: 20px; font-size: 11px; }
+    .ac-card { flex: 0 0 85%; padding: 10px; border-radius: 16px; }
+    .ac-num { font-size: 22px; }
+    .ac-meta h4 { font-size: 13px; }
+}
+
+@media (hover: none) {
+    .ac-card:hover { transform: none; }
+    .ac-card:hover .ac-img img { transform: none; }
+}
+</style>
+<!-- Campaign Strategy & Funnel Start -->
+<section class="cs-section">
+    <div class="container">
+
+        <div class="section-title text-center">
+            <div class="section-title__tagline">
+                <div class="line1"></div>
+                <p>Strategy</p>
+                <div class="line2"></div>
+            </div>
+            <h2 class="section-title__title">Campaign Strategy &amp; Funnel</h2>
+            <p class="cs-intro">
+                For every campaign, I build a structured strategy before touching the
+                ad account. The goal is always <b>clarity of thinking first,
+                execution second.</b>
+            </p>
+        </div>
+
+        <!-- Approach points -->
+        <div class="cs-points">
+
+            <div class="cs-point">
+                <span class="cs-point__icon"><i class="fas fa-bullseye"></i></span>
+                <h4>Define The Objective</h4>
+                <p>Clear goal before any spend.</p>
+            </div>
+
+            <div class="cs-point">
+                <span class="cs-point__icon"><i class="fas fa-users"></i></span>
+                <h4>Map The Audience</h4>
+                <p>Demographic and psychographic layers.</p>
+            </div>
+
+            <div class="cs-point">
+                <span class="cs-point__icon"><i class="fas fa-lightbulb"></i></span>
+                <h4>Plan The Creative</h4>
+                <p>Direction planned across formats.</p>
+            </div>
+
+            <div class="cs-point">
+                <span class="cs-point__icon"><i class="fas fa-filter"></i></span>
+                <h4>Design The Funnel</h4>
+                <p>A 3-stage funnel built for results.</p>
+            </div>
+
+        </div>
+
+        <!-- Funnel -->
+        <div class="cs-funnel">
+
+            <div class="cs-stage cs-stage--1">
+                <span class="cs-stage__tag">Stage 01</span>
+                <h3>Awareness</h3>
+                <p>Reach the right people and get noticed.</p>
+            </div>
+
+            <div class="cs-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="cs-stage cs-stage--2">
+                <span class="cs-stage__tag">Stage 02</span>
+                <h3>Consideration</h3>
+                <p>Build interest, trust and intent.</p>
+            </div>
+
+            <div class="cs-arrow"><i class="fas fa-arrow-right"></i></div>
+
+            <div class="cs-stage cs-stage--3">
+                <span class="cs-stage__tag">Stage 03</span>
+                <h3>Conversion</h3>
+                <p>Turn intent into leads and sales.</p>
+            </div>
+
+        </div>
+
+        <!-- Bottom note -->
+        <div class="cs-bottom">
+            <div class="cs-bottom__icon"><i class="fas fa-coins"></i></div>
+            <h4>
+                Budget is allocated by funnel stage, <span>not spent flat.</span>
+            </h4>
+        </div>
+
+    </div>
+</section>
+<!-- Campaign Strategy & Funnel End -->
+
+<style>
+.cs-section, .cs-section * { box-sizing: border-box; }
+.cs-section { padding: 60px 0; }
+
+.cs-intro {
+    max-width: 720px;
+    margin: 14px auto 0;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #777;
+}
+.cs-intro b { color: #111; }
+
+/* ---------- Points ---------- */
+.cs-points {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 36px;
+}
+.cs-point {
+    position: relative;
+    overflow: hidden;
+    padding: 22px 18px;
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 16px;
+    transition: all 0.35s ease;
+}
+.cs-point::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background: #e40a2d;
+    transition: width 0.4s ease;
+}
+.cs-point:hover {
+    transform: translateY(-5px);
+    border-color: #e40a2d;
+    box-shadow: 0 16px 34px rgba(228,10,45,0.12);
+}
+.cs-point:hover::after { width: 100%; }
+
+.cs-point__icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    background: #e40a2d;
+    color: #fff;
+    font-size: 18px;
+    box-shadow: 0 8px 18px rgba(228,10,45,0.28);
+}
+.cs-point h4 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #111;
+}
+.cs-point p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #777;
+}
+
+/* ---------- Funnel ---------- */
+.cs-funnel {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 30px;
+}
+.cs-stage {
+    flex: 1;
+    min-width: 0;
+    padding: 26px 22px;
+    border-radius: 16px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+.cs-stage:hover { transform: translateY(-5px); }
+
+.cs-stage--1 { background: #171717; }
+.cs-stage--2 { background: #3a1a20; }
+.cs-stage--3 { background: #e40a2d; }
+
+.cs-stage__tag {
+    display: inline-block;
+    padding: 3px 12px;
+    margin-bottom: 12px;
+    border-radius: 50px;
+    background: rgba(255,255,255,0.14);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.cs-stage h3 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #fff;
+}
+.cs-stage p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.75);
+}
+
+.cs-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    min-width: 30px;
+    color: #e40a2d;
+    font-size: 18px;
+}
+
+/* ---------- Bottom ---------- */
+.cs-bottom {
+    margin-top: 20px;
+    padding: 18px 26px;
+    border-radius: 14px;
+    background: #f8f8f8;
+    border-left: 4px solid #e40a2d;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.cs-bottom__icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e40a2d;
+    color: #fff;
+    font-size: 17px;
+}
+.cs-bottom h4 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #111;
+}
+.cs-bottom h4 span { color: #e40a2d; }
+
+/* ---------- Tablet ---------- */
+@media (max-width: 991px) {
+    .cs-points { grid-template-columns: repeat(2, 1fr); }
+    .cs-stage h3 { font-size: 21px; }
+    .cs-stage { padding: 20px 16px; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 767px) {
+    .cs-section { padding: 40px 0; }
+    .cs-intro { font-size: 13.5px; }
+    .cs-points { gap: 12px; margin-top: 26px; }
+    .cs-point { padding: 16px 14px; }
+    .cs-point h4 { font-size: 14px; }
+    .cs-point p { font-size: 12px; }
+
+    .cs-funnel { flex-direction: column; gap: 6px; }
+    .cs-arrow { width: 100%; height: 24px; }
+    .cs-arrow i { transform: rotate(90deg); }
+
+    .cs-bottom { padding: 14px 16px; gap: 12px; }
+    .cs-bottom__icon { width: 38px; height: 38px; min-width: 38px; font-size: 15px; }
+    .cs-bottom h4 { font-size: 15px; line-height: 1.5; }
+}
+
+@media (max-width: 420px) {
+    .cs-points { grid-template-columns: 1fr; }
+}
+
+@media (hover: none) {
+    .cs-point:hover,
+    .cs-stage:hover { transform: none; }
+}
+</style>
     
 
 
